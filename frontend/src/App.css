@@ -1,0 +1,277 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f1eb;
+  color: #3e2723;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* HEADER */
+
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: 42px;
+  color: #4e342e;
+}
+
+.header p {
+  margin: 0;
+  color: #795548;
+  font-size: 18px;
+}
+
+/* FORM */
+
+.form-card {
+  max-width: 650px;
+  margin: 0 auto 45px;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-card h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #4e342e;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #4e342e;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c8b8aa;
+  border-radius: 7px;
+  font-size: 16px;
+  background-color: #fff;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #795548;
+  box-shadow: 0 0 0 2px rgba(121, 85, 72, 0.1);
+}
+
+/* SAVE BUTTON */
+
+.save-button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  background-color: #6f4e37;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.save-button:hover {
+  background-color: #4e342e;
+}
+
+.save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* CANCEL BUTTON */
+
+.cancel-button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px solid #6f4e37;
+  border-radius: 7px;
+  background-color: white;
+  color: #6f4e37;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cancel-button:hover {
+  background-color: #f5f1eb;
+}
+
+/* MESSAGES */
+
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+  color: #4e342e;
+}
+
+.error {
+  color: #b3261e;
+}
+
+/* SAVED BREWS */
+
+.saved-section {
+  margin-top: 20px;
+}
+
+.saved-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #4e342e;
+  font-size: 30px;
+}
+
+/* BREW GRID */
+
+.brews-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 20px;
+}
+
+/* BREW CARD */
+
+.brew-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.brew-card:hover {
+  transform: translateY(-3px);
+}
+
+.brew-card h3 {
+  margin-top: 0;
+  color: #6f4e37;
+  font-size: 22px;
+}
+
+.brew-card p {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.brew-card strong {
+  color: #4e342e;
+}
+
+/* CARD BUTTONS */
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.edit-button,
+.delete-button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.edit-button {
+  background-color: #d7b899;
+  color: #3e2723;
+}
+
+.edit-button:hover {
+  background-color: #c8a98d;
+}
+
+.delete-button {
+  background-color: #8d4b4b;
+  color: white;
+}
+
+.delete-button:hover {
+  background-color: #713a3a;
+}
+
+/* EMPTY MESSAGE */
+
+.empty-message {
+  text-align: center;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  color: #795548;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .app {
+    padding: 25px 15px;
+  }
+
+  .header h1 {
+    font-size: 32px;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+
+  .brews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-buttons {
+    flex-direction: column;
+  }
+}
